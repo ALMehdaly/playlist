@@ -469,6 +469,7 @@ https://fastly-live.servers8.com/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGFubm
 https://raw.github.com/ALMehdaly/playlist/TV/811SDR4k.m3u
 
 #EXTINF:-1 tvg-logo="https://raw.github.com/ALMehdaly/picon/TV/Thmanyah.png" group-title="THMANYAH GITHUB CH",Thmanyah 812 4k SDR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.4022.96 
 https://raw.github.com/ALMehdaly/playlist/TV/812SDR4k.m3u
 
 
