@@ -7,7 +7,7 @@ def update_playlist():
     TOKEN_FILE = "token812HDR.txt"
 
     PLAYLIST_FILES = [
-        "812HDR4k.m3u"
+        "812HDR.m3u"
     ]
 
     try:
