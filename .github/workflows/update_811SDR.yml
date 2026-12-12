@@ -1,1 +1,39 @@
+name: Update M3U Token
 
+on:
+  workflow_dispatch:
+
+  push:
+    paths:
+      - 'token811SDR.txt'
+
+jobs:
+  update-token:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: 📥 تحميل الكود من المستودع
+        uses: actions/checkout@v4
+
+      - name: 🐍 إعداد بايثون
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: ⚙️ تشغيل سكربت التحديث
+        run: python update_THMANYAH811SDR.py
+
+      - name: 💾 حفظ التغييرات ورفعها
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add  811SDR4k.m3u 811FHD.m3u
+          if git diff --staged --quiet; then
+            echo "لا توجد تغييرات للرفع"
+          else
+            git commit -m "🤖 تحديث التوكن تلقائياً في القوائم"
+            git push
+          fi
