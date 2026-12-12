@@ -7,7 +7,7 @@ def update_playlist():
     PLAYLIST_FILES = [
         "811.m3u",
         "811SDR4k.m3u",
-        "813FHD.m3u",
+        "811FHD.m3u",
     ]
 
     try:
