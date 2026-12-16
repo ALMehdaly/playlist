@@ -466,6 +466,22 @@ https://fastly-live.servers8.com/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGFubm
 
 
 
+#EXTINF:-1 tvg-logo="https://raw.github.com/ALMehdaly/picon/TV/Thmanyah.png" group-title="THMANYAH GITHUB CH",Thmanyah 811 SDR 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
+https://tencent-live.servers8.com/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGFubmVsTmFtZSI6IkNIMTEtRlRBIiwiZXhwIjoxNzk3NDUzNDA0LCJnZW9CeXBhc3MiOmZhbHNlLCJoYXNTdWJzY3JpcHRpb25zIjp0cnVlLCJpYXQiOjE3OTc0MzU0MDQsImlwIjoiOTUuMTg2LjIyLjIzMyIsImlwX3Y0IjoiOTUuMTg2LjIyLjIzMyIsImlwX3Y2IjoiIiwibGl2ZUlkIjoiOHNvbjM5MmlwbDQ2cXU1M3QzZWtycHM3byIsImxpdmVUeXBlIjoibWF0Y2giLCJuYmYiOjE3OTc0MzUzNDQsInF1YWxpdHlGaWx0ZXIiOiJ2aWRlb19keW5hbWljX3JhbmdlOnNkcjt2aWRlb19oZWlnaHQ6MS0yMTYwIiwidXNlckFnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NDsgcnY6MTUyLjApIEdlY2tvLzIwMTAwMTAxIEZpcmVmb3gvMTUyLjAiLCJ1c2VySWQiOiI1REprMW1TSVVtUW4wTndOeGR1c2ZqNkVRVzMyIn0.WpnGasgH6bNbs5qWOcEaENkTWAcNc5-BLZ124nQCjAA/live/CH11-FTA/index.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.github.com/ALMehdaly/picon/TV/Thmanyah.png" group-title="THMANYAH GITHUB CH",Thmanyah 811 HDR 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.4022.96
+https://tencent-live.servers8.com/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGFubmVsTmFtZSI6IkNIMTEiLCJleHAiOjE3OTc0NTgxMTUsImdlb0J5cGFzcyI6ZmFsc2UsImhhc1N1YnNjcmlwdGlvbnMiOnRydWUsImlhdCI6MTc5NzQ0MDExNSwiaXAiOiI5NS4xODYuMjIuMjMzIiwiaXBfdjQiOiI5NS4xODYuMjIuMjMzIiwiaXBfdjYiOiIiLCJsaXZlSWQiOiI4c29uMzkyaXBsNDZxdTUzdDNla3JwczdvIiwibGl2ZVR5cGUiOiJtYXRjaCIsIm5iZiI6MTc5NzQ0MDA1NSwicXVhbGl0eUZpbHRlciI6InZpZGVvX2hlaWdodDoxLTIxNjAiLCJ1c2VyQWdlbnQiOiJNb3ppbGxhLzUuMCAoTWFjaW50b3NoOyBJbnRlbCBNYWMgT1MgWCAxMF8xNV83KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTQ5LjAuMC4wIFNhZmFyaS81MzcuMzYgRWRnLzE0OS4wLjQwMjIuOTYiLCJ1c2VySWQiOiI1REprMW1TSVVtUW4wTndOeGR1c2ZqNkVRVzMyIn0.gDd-Fm_BYdZ9nYlcVtPM_UM98dlWadieDoVBFhIjA0Q/live/CH11/index.m3u8
+
+
+
+
+
+
 #EXTINF:-1 tvg-logo="https://raw.github.com/ALMehdaly/picon/TV/Thmanyah.png" group-title="THMANYAH GITHUB CH",Thmanyah 811 HDR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.4022.96 
 https://raw.github.com/ALMehdaly/playlist/TV/811HDR.m3u
