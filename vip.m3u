@@ -1205,10 +1205,79 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/DBR2_HEVC/wv-pr/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12d37f04317d5c2e5f044a79f967c67e:75deea8e41e389997f34d0ebca3f1fb7
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/SHS_HEVC/wv-pr/manifest.mpd
-#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/BST_264_Color.png" group-title="STC TV SPORT ©",STCtv BAHRAN SPORTS
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/BST_264_Color.png" group-title="STC TV SPORT ©",STCtv BAHRAN SPORTS 1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4715ff70915cd2a490da7e63251072c2:1c349d100a1abaacd76fe62d628fd7ab
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/BST_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/BST2_264_Color.png" group-title="STC TV SPORT ©",STCtv BAHRAN SPORTS 2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0617c6393234385f7f1b1265185c6617:20a4559ab95e69818252d40b7db6d2b0
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/BST2_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/KSTV_264_Color.png" group-title="STC TV SPORT ©",STCtv KUWAIT SPORTS 1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c87db7a13eb8c08e3b5f5ca8c3374856:2e81c7d33815352dc2b5ea701d524da7
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/KSTV_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/KTVS2_264_Color.png" group-title="STC TV SPORT ©",STCtv KUWAIT SPORTS 2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=43b363cf036b72337b2a020d44ac7fd4:3724ffa4150ff69cbf7ad075dce3123a
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/KTVS2_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/JTVS_264_Color.png" group-title="STC TV SPORT ©",STCtv JORDAN SPORTS 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8d480a5269d70d7c753c6486d01a249:af2949653edcd9927577a039d1fc2f90
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/JTVS_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/ARY1_264_Color.png" group-title="STC TV SPORT ©",STCtv ARY 1  
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6ae7f38dd3af6a45476b2f0d4e0ca732:f903940014c5444ce25ab41cbcf7311c
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ARY1_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/ARY2_264_Color.png" group-title="STC TV SPORT ©",STCtv ARY 2  
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ce9f1ea8826b4cc92cd33f1f0497f805:74a12fde525ffc4503af0c911dbef008
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ARY2_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/ARY3_264_Color.png" group-title="STC TV SPORT ©",STCtv ARY 3  
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f7ee1f375d47e16ccbd34796e47a089:4006be1615a14ce4503a405dea011723
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ARY3_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/LBS1_264_Color.png" group-title="STC TV SPORT ©",STCtv LBS 1  
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0a2ef9975bf703cb585304d64c97d28a:9b03f0c4a8cb8698e0b92c38765b3c56
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/LBS1_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/LBS2_264_Color.png" group-title="STC TV SPORT ©",STCtv LBS 2 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3bdac733cddfb3e3fdeaa905b9ad81f8:7c7a9ba98844c43cbe8d51b6cee68803
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/LBS2_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/WTSP_264_Color.png" group-title="STC TV SPORT ©",STCtv WT SP
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d46641d7f1ef5c7cf709462e153944fc:d432e6e3c0e7519a96677e3db518d151
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/WTSP_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/IQSP_264_Color.png" group-title="STC TV SPORT ©",STCtv IRAQ SP
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d050b3e86a8790bafab47e009b69f94e:05fb27b9fd2214dbc4a6752e454b5f9d
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/IQSP_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/AHLY_264_Color.png" group-title="STC TV SPORT ©",STCtv AHLY TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=50315f5b86b926791305446c9d416e2e:fd6bb2c5904ed638a70c1c2bc77227dc
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/AHLY_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/ZMTV_264_Color.png" group-title="STC TV SPORT ©",STCtv ZMALK TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be030729994add5aaaccb506336be9de:1ca2bb42b91eaabf4a3214c1dc94a88f
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ZMTV_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/NILS_264_Color.png" group-title="STC TV SPORT ©",STCtv NILE SP 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3d483ab76dc785255fabe849a61195db:32b5c495af99120f308e5c970cae8201
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/NILS_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/SPLHD_264_Color.png" group-title="STC TV SPORT ©",STCtv SPORT PLUS  
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cacba19e117c0dee2b56a31b8165688:8e9ee8d6384cb1cbf9e882f6b6c6c9f0
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/SPLHD_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/HDAF_264_Color.png" group-title="STC TV SPORT ©",STCtv HDAF   
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ad9c87a0e05e569250bf7851b4068e68:2bf36dcc11c104d2b3282ec0b32e3cbb
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/HDAF_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/PALSP_264_Color.png" group-title="STC TV SPORT ©",STCtv PAL SP   
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e931fc3f78a4633be02a8f2278d9ad11:54809409ae5b0905d5f5663fe2454cfdb
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/PALSP_HEVC/wv-pr/manifest.mpd
+
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/OMSP_264_Color.png" group-title="STC TV SPORT ©",STCtv OMAN SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c0784d9c56707fc9660fd6d3b079f5cd:38d2f042d7b22c4f718ed273e9fe7b79
@@ -1233,24 +1302,17 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ONSM_HEVC/wv-pr/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2a8413b1c0d278004eb38db16183197e:2b0c3989215fc26f589b85f9767a99f9
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ONSPL_HEVC/wv-pr/manifest.mpd
-#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/KST_264_Color.png" group-title="STC TV SPORT ©",STCtv SBC
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dbeadd802d38db99384d36b08344d303:f67885a1e6a52f11eb133dc422144434
-https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/KST_HEVC/wv-pr/manifest.mpd
-#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/ROTK_264_Color.png" group-title="STC TV SPORT ©",STCtv Rotana K HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ce4e01ce30988babcc4ed18ceeef01bc:a5c1b40cae897024745e56343cf43b50
-https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ROTK_HEVC/wv-pr/manifest.mpd
-#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/MB1_264_Color.png" group-title="STC TV SPORT ©",STCtv MBC 1 HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bb122edd125fadeb6c01deb3cfe16d1d:9d74a531df6f2cedda02b6c9f564d39a
-https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MB1_HEVC/wv-pr/manifest.mpd
-#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/MBMS2_264_Color.png" group-title="STC TV SPORT ©",STCtv MBC MASR 2 HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4da4fec209622c5da04762e8d2d2f1d7:4495168cf1a99038546b9d042dbe7c97
-https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MBMS2_HEVC/wv-pr/manifest.mpd
-#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/MBAH_264_Color.png" group-title="STC TV SPORT ©",STCtv Mbc Action
-#KODIPROP:inputstream.adaptive.license_type=clearkey
+
+
+
+
+
+
+
+
+
+
+
 #KODIPROP:inputstream.adaptive.license_key=5567531458e9c2e93d22935c45fdef52:f2f613fb2132acd019d2a96bf1be15c1
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MBAH_HEVC/wv-pr/manifest.mpd
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/STCD_264_Color.png" group-title="STC TV ©",STCtv Drama HD
@@ -1573,10 +1635,18 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/AHMS_HEVC/wv-pr/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d2a1a984b3f9587bfe450b4335f5f672:59487c0c415a995e9bd2d384d08871b4
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/NAR_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/NAD_264_Color.png" group-title="STC TV ©",STCtv ALNAHAR DRAMA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f6204e4d7aa3538fded62be8c04ad0c7:0d6e44ff40173c6de135c4544d6cb888
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/NAD_HEVC/wv-pr/manifest.mpd
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/CBC_264_Color.png" group-title="STC TV ©",STCtv CBC TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=92e25d983c1cc0f0aa7c6981c8a0d9f4:87e328a98f971797feb9b30c4555d82b
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/CBC_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/CBD_264_Color.png" group-title="STC TV ©",STCtv CBC DRAMA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bbe52bf1e9dedfb41ec620eee7455c93:7c005ea4fa236bfb9fd5f97336feb637
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/CBD_HEVC/wv-pr/manifest.mpd
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/TEN_264_Color.png" group-title="STC TV ©",STCtv TEN TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=15448afa3aefa9e1a6b8342a1c83eb2a:70fe8d1487e639ae3dac4964b4e858b1
