@@ -280,10 +280,7 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/NGO_HEVC/wv-pr/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=276e56bc14095f327bbf0c936eb7b38c:63127eaddb18c596db05657424849519
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/NHD_HEVC/wv-pr/manifest.mpd
-#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/MBT_264_Color.png" group-title="STC TV ©",STCtv THAQAFIYAH
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=006b47f0f6aec33602f3e6253ce8f09e:e2017291417ccc423f262abc03cca9e7
-https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MBT_HEVC/wv-pr/manifest.mpd
+
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/KSA1_264_Color.png" group-title="STC TV ©",STCtv saudi 1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=74206a6415616eaa383754ac4a7e4e0c:4efdc868ec53656d4f3ec8e09b814402
