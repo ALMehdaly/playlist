@@ -2075,10 +2075,12 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/SPLHD_HEVC/wv-pr/manifest.mpd
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/HDAF_264_Color.png" group-title="STC TV SPORT ©",STCtv HDAF   
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ad9c87a0e05e569250bf7851b4068e68:2bf36dcc11c104d2b3282ec0b32e3cbb
+
+
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/HDAF_HEVC/wv-pr/manifest.mpd
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/PALSP_264_Color.png" group-title="STC TV SPORT ©",STCtv PAL SP   
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e931fc3f78a4633be02a8f2278d9ad11:54809409ae5b0905d5f5663fe2454cfdb
+#KODIPROP:inputstream.adaptive.license_key=https:e931fc3f78a4633be02a8f2278d9ad11:54809409ae5b0905d5f5663fe2454cfd
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/PALSP_HEVC/wv-pr/manifest.mpd
 
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/OMSP_264_Color.png" group-title="STC TV SPORT ©",STCtv OMAN SPORTS
@@ -2112,12 +2114,6 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ONSPL_HEVC/wv-pr/manifest.mpd
 
 
 
-
-
-
-
-#KODIPROP:inputstream.adaptive.license_key=5567531458e9c2e93d22935c45fdef52:f2f613fb2132acd019d2a96bf1be15c1
-https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MBAH_HEVC/wv-pr/manifest.mpd
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/STCD_264_Color.png" group-title="STC TV ©",STCtv Drama HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4307d51136956e78dd17fe4884ba66d1:e81223c66a46efacd95b83c9ebbb8c1c
@@ -2450,6 +2446,10 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/CBC_HEVC/wv-pr/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=bbe52bf1e9dedfb41ec620eee7455c93:7c005ea4fa236bfb9fd5f97336feb637
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/CBD_HEVC/wv-pr/manifest.mpd
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/CBS_264_Color.png" group-title="STC TV ©",STCtv CBC SOFRA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335b0869905fe50f5078bb2258bbf379:bfb9d58ab091637e5f159207132bfc10
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/CBS_HEVC/wv-pr/manifest.mpd
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/TEN_264_Color.png" group-title="STC TV ©",STCtv TEN TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=15448afa3aefa9e1a6b8342a1c83eb2a:70fe8d1487e639ae3dac4964b4e858b1
@@ -2462,18 +2462,10 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/KWN1_HEVC/wv-pr/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=315720a90ddefcaf91ee58ff35c61cb1:42f5c7725fe335db6715068248fa997e
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/KWN2_HEVC/wv-pr/manifest.mpd
-#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/CBS_264_Color.png" group-title="STC TV ©",STCtv CBC SOFRA
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=335b0869905fe50f5078bb2258bbf379:bfb9d58ab091637e5f159207132bfc10
-https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/CBS_HEVC/wv-pr/manifest.mpd
-#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/CBD_264_Color.png" group-title="STC TV ©",STCtv CBC DRAMA
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bbe52bf1e9dedfb41ec620eee7455c93:7c005ea4fa236bfb9fd5f97336feb637
-https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/CBD_HEVC/wv-pr/manifest.mpd
-#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/NAD_264_Color.png" group-title="STC TV ©",STCtv NAHAR DRAMA
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f6204e4d7aa3538fded62be8c04ad0c7:0d6e44ff40173c6de135c4544d6cb888
-https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/NAD_HEVC/wv-pr/manifest.mpd
+
+
+
+
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/MB3_264_Color.png" group-title="STC TV ©",STCtv MBC 3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ed5ca9f7aafa02e7ba138eff7c021c8f:f27dae60067ad34b5a921af79a041372
@@ -2530,14 +2522,35 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/RTD_HEVC/wv-pr/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cfa79dd00db0005b77e18515e3adbdd7:9556d6db1074b82ade91f66f43a6c05b
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ARH_HEVC/wv-pr/manifest.mpd
+
+
+
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/MDI_264_Color.png" group-title="STC TV ©",STCtv Al Majd EDU
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5ac48b561c059241c4f97d3357994ad3:60bf92ecab42cd19acc6c7b30fab9ded
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MDI_HEVC/wv-pr/manifest.mpd
+
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/MDH_264_Color.png" group-title="STC TV ©",STCtv Al Majd HEDTH
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e067987814955dc4b7cea05dba7454f:85e3a2a0d0fbe832392b4bee2b7bf25a
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MDH_HEVC/wv-pr/manifest.mpd
+
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/KSAM_264_Color.png" group-title="STC TV ©",STCtv Al Majd 3 QURAN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=389ff5820a3197459122b1ebf0c4f623:301fb1b4885093db3ef9098bd311ef13
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/KSAM_HEVC/wv-pr/manifest.mpd
+
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/SHQ_264_Color.png" group-title="STC TV ©",STCtv SHARJAH QURAN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=801fc9a8561073db00c5660ed198e36a:ddef5317d850a6443b6b2cf45e417753
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/SHQ_HEVC/wv-pr/manifest.mpd
+
+
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/BHQ_264_Color.png" group-title="STC TV ©",STCtv BAHRAIN QURAN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6a37395922cbcaae8fd8bf4bc7119566:83430504cdd962499a6e279a1840bd41
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/BHQ_HEVC/wv-pr/manifest.mpd
+
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/KSA_264_Color.png" group-title="STC TV ©",STCtv KSA NEWS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8c85721a7f9341b34c20577f4a05521a:16bd07488ada6549b1d857fd923c7ca1
@@ -2642,6 +2655,17 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/DMCSD_HEVC/wv-pr/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a9e4c91b7944084f1a032af92a49bd6:77f34170f0f689101aa130f64db84b46
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/AOULA_HEVC/wv-pr/manifest.mpd
+
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/IENR_264_Color.png" group-title="STC TV ©",STCtv IEN R 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7de7d35163df625eedffa4bf658338e3:07e27427111c16b07f2a9081c4346074
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/IENR_HEVC/wv-pr/manifest.mpd
+
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/IENDH_264_Color.png" group-title="STC TV ©",STCtv IEN 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5dd157573fae6d8531d8d80cc4cffa41:37c7389f91eb6787b72045257b90af70
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/IENDH_HEVC/wv-pr/manifest.mpd
+
 
 
 
