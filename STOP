@@ -4,3 +4,8 @@
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/BIG_HEVC/wv-pr/manifest.mpd
 
 
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/MBT_264_Color.png" group-title="STC TV ©",STCtv THAQAFIYAH
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=006b47f0f6aec33602f3e6253ce8f09e:e2017291417ccc423f262abc03cca9e7
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MBT_HEVC/wv-pr/manifest.mpd
+
